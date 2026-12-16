@@ -1,0 +1,19 @@
+<resources>
+    <string name="login_required">%1$s • Войдите на сайте</string>
+    <string name="login_check">%1$s • Проверка входа</string>
+    <string name="login_pending">%1$s • Вход пока не подтверждён</string>
+    <string name="login_error">%1$s • %2$s</string>
+    <string name="login_save">%1$s • Сохраняем вход…</string>
+    <string name="login_hint">%1$s • Войдите и вернитесь в Luma</string>
+    <string name="search_progress">Поиск  ·  %1$s</string>
+    <string name="magnet_progress">Загрузка  ·  %1$s</string>
+    <string name="source_info">%1$s  ·  %2$s</string>
+    <string name="detail_failure">TMDB · дополнительные сведения недоступны</string>
+    <string name="shelf_switch">%1$s  ▾</string>
+    <string name="last_played">Последний запуск · %1$s</string>
+    <string name="server_status">TorrServer · %1$s</string>
+    <string name="guide_section">%1$s  %2$s</string>
+    <string name="account_saved">%1$s · Сессия сохранена. Для проверки нажмите «Проверить сессию».</string>
+    <string name="account_change">Войти заново · %1$s</string>
+    <string name="account_login">Войти и включить %1$s</string>
+</resources>
